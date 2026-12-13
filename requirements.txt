@@ -1,0 +1,4 @@
+fastapi
+uvicorn
+tplinkrouterc6u
+python-dotenv
